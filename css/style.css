@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap");
+
+* {
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+  font-family: "Fugaz One", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: yellowgreen;
+  text-align: center;
+  padding: 10px;
+}
+
+main {
+  flex: 2;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 20px;
+  row-gap: 10px;
+  padding: 10px;
+}
+
+article {
+  background-color: bisque;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+
+section {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  text-align: center;
+}
+
+ul {
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+}
+
+@media (min-width: 768px) {
+  img {
+    width: 400px;
+  }
+}
+footer {
+  background-color: darkorange;
+  text-align: center;
+  padding: 20px;
+}
